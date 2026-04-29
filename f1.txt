@@ -1,2 +1,3 @@
-This is first file 
-file is updated in master
+This is first file.
+File is updated in branch1.
+
